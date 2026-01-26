@@ -18,7 +18,7 @@ import {
   SiCss3,
   SiJavascript,
   SiPostman,
-
+  SiPython,
   SiVsco,
   SiC,
 } from "react-icons/si";
@@ -30,6 +30,7 @@ const allSkills = [
   { name: "HTML", category: "Frontend", icon: <SiHtml5 /> },
   { name: "CSS", category: "Frontend", icon: <SiCss3 /> },
   { name: "JavaScript", category: "Languages", icon: <SiJavascript /> },
+  { name: "Python", category: "Languages", icon: <SiPython /> },
   { name: "C", category: "Languages", icon: <SiC /> },
   { name: "TypeScript", category: "Languages", icon: <SiTypescript /> },
   { name: "jQuery", category: "Frontend", icon: <SiJquery /> },
