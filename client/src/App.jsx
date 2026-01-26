@@ -38,7 +38,7 @@ export default function App() {
     <div className="min-h-screen transition-colors duration-500">
       <ToastContainer position="top-center"/>
       <Navbar theme={theme} toggleTheme={toggleTheme} />
-      <main className="max-w-6xl mx-auto px-6">
+      <main className="max-w-8xl mx-auto px-4">
         <Hero />
         <About />
         <Skills />

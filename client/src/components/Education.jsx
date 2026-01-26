@@ -1,4 +1,5 @@
 import React from "react";
+import { motion } from "framer-motion";
 
 // Replace these with actual logos URLs or import local images
 import XYZLogo from "../assets/university.jpg";
@@ -35,11 +36,18 @@ export default function Education() {
       <h2 className="text-4xl font-bold mb-8">Education</h2>
 
       <div className="relative w-full max-w-4xl">
-       
+
 
         <div className="flex flex-col gap-10">
           {educationData.map((edu, idx) => (
-            <div key={idx} className="flex items-start relative">
+            <motion.div
+
+              initial={{ y: 80, opacity: 0 }}
+              whileInView={{ y: 0, opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+
+              key={idx} className="flex items-start relative">
 
               <div className="ml-12 p-4 bg-white dark:bg-black rounded-lg shadow-md hover:shadow-lg transition duration-300 w-full flex flex-col md:flex-row items-start md:items-center gap-4">
                 {/* Logo */}
@@ -59,7 +67,7 @@ export default function Education() {
                   <p className="text-cyan-400 font-mono font-semibold">{edu.percentage}</p>
                 </div>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </div>

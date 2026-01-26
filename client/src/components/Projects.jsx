@@ -65,7 +65,7 @@ export default function Projects() {
   return (
     <section id="projects" className="py-20">
       <motion.div
-        initial={{ y: 8, opacity: 0 }}
+        initial={{ y: 80, opacity: 0 }}
         whileInView={{ y: 0, opacity: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}

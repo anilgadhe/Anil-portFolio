@@ -22,6 +22,7 @@ import {
   SiVsco,
   SiC,
 } from "react-icons/si";
+import { motion } from "framer-motion";
 
 // Skills list
 const allSkills = [
@@ -45,7 +46,7 @@ const allSkills = [
   { name: "Vercel", category: "Tools", icon: <SiVercel /> },
   { name: "Render", category: "Tools", icon: <SiRender /> },
   { name: "Postman", category: "Tools", icon: <SiPostman /> },
-  { name: "VSCode", category: "Tools", icon: <SiVsco/> },
+  { name: "VSCode", category: "Tools", icon: <SiVsco /> },
 ];
 
 // Categories for toggle
@@ -77,7 +78,12 @@ export default function SkillsSQLDropdown() {
       : allSkills.filter(skill => skill.category === selectedCategory);
 
   return (
-    <div className="min-h-screen text-black dark:text-white flex flex-col items-center p-6">
+    <motion.div
+      initial={{ opacity: 0, y: 80 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.5 }}
+      className="min-h-screen text-black dark:text-white flex flex-col items-center p-6">
       <h2 className="text-4xl font-bold mb-4">Skills Table</h2>
 
       {/* Toggle Buttons */}
@@ -142,6 +148,6 @@ export default function SkillsSQLDropdown() {
           </tbody>
         </table>
       </div>
-    </div>
+    </motion.div>
   );
 }

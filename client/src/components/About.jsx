@@ -3,12 +3,12 @@ import { motion } from "framer-motion";
 
 export default function About() {
   return (
-    <section id="about" className="py-20">
+    <section id="about" className="py-10">
       <motion.div
-        initial={{ x: -20, opacity: 0 }}
+        initial={{ x: -30, opacity: 0 }}
         whileInView={{ x: 0, opacity: 1 }}
         viewport={{ once: true }}
-        transition={{ duration: 0.55 }}
+        transition={{ duration: 1 }}
         className="max-w-4xl mx-auto"
       >
         <h2 className="text-2xl font-semibold mb-4">About Me</h2>
@@ -29,7 +29,7 @@ export default function About() {
           <div className="glass p-5 rounded-xl border border-white/6">
             <h4 className="font-medium">Focus Areas</h4>
             <p className="text-gray-600 dark:text-gray-300 mt-2 text-sm">
-              MERN stack,bootstrap, Tailwind CSS, clean architecture, unit testing,Docker, CI/CD,Github actions and developer experience.
+              React,bootstrap, Tailwind CSS, clean architecture, Backend(nodejs,Express.js),DB(Mysql,MongoDB) and git ,Github,Deployment.
             </p>
           </div>
         </div>

@@ -19,7 +19,7 @@ export default function BottomNavbar({ theme, toggleTheme }) {
           px-6 py-3 rounded-2xl
           border border-black/20 dark:border-white/20
           shadow-lg
-          bg-white/70 dark:bg-black/40
+          bg-white/70 dark:bg-teal-950
           w-[90vw] max-w-[480px]
         "
       >
@@ -79,7 +79,7 @@ export default function BottomNavbar({ theme, toggleTheme }) {
         {/* Theme Toggle */}
         <button
           onClick={toggleTheme}
-          className="p-2 rounded-lg hover:bg-black/10 dark:hover:bg-white/10 transition text-black dark:text-white"
+          className="p-2 rounded-lg hover:bg-black/10 dark:hover:bg-/10 transition text-black dark:text-white"
         >
           {theme === "dark" ? <HiSun size={18} /> : <HiMoon size={18} />}
         </button>
