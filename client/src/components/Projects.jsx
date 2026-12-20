@@ -16,13 +16,13 @@ const projects = [
     title: "Shah Brothers - Agri Store",
     desc: "Contributed to the development and migration of an e-commerce platform from React.js to Next.js to improve SEO and performance. Built reusable frontend components, integrated REST APIs using Redux Toolkit, and implemented Razorpay payment gateway integration.",
     img: shah, // Replace with Shah Brothers project image
-    demo: "ADD_SHAH_BROTHERS_LIVE_URL",
+    demo: "https://shahbrothers.in/",
   },
   {
     title: "Sweetie Catering",
     desc: "Developed and maintained a CMS-based catering platform with dynamic content management. Designed and integrated RESTful APIs connecting the Admin Panel, Flutter application, and website. Implemented Redux Toolkit for state management and seamless API integration.",
     img: sweetie, // Replace with Sweetie Catering project image
-    demo: "ADD_SWEETIE_CATERING_LIVE_URL",
+    demo: "https://www.sweetiecatering.nl",
   },
   {
     title: "Resume AI Builder",
