@@ -15,6 +15,7 @@ import {
   SiVercel,
   SiRender,
   SiHtml5,
+  SiNextdotjs,
   SiCss3,
   SiJavascript,
   SiPostman,
@@ -27,6 +28,7 @@ import { motion } from "framer-motion";
 // Skills list
 const allSkills = [
   { name: "React", category: "Frontend", icon: <SiReact /> },
+  { name: "Nextjs", category: "Frontend", icon: <SiNextdotjs /> },
   { name: "HTML", category: "Frontend", icon: <SiHtml5 /> },
   { name: "CSS", category: "Frontend", icon: <SiCss3 /> },
   { name: "JavaScript", category: "Languages", icon: <SiJavascript /> },

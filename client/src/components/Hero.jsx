@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import pic from "../assets/passport.jpg"
-import resume from "../assets/Anil_gade.pdf"
+import resume from "../assets/Anil_resume.pdf"
 import { motion, AnimatePresence } from "framer-motion";
 
 
