@@ -32,10 +32,10 @@ const educationData = [
 
 export default function Education() {
   return (
-    <div className="min-h-screen text-black  dark:text-white flex flex-col items-center p-20">
+    <div className="min-h-screen w-full text-black dark:text-white flex flex-col items-center py-12">
       <h2 className="text-4xl font-bold mb-8">Education</h2>
 
-      <div className="relative w-full max-w-4xl">
+      <div className="relative w-full max-w-7xl">
 
 
         <div className="flex flex-col gap-10">

@@ -83,7 +83,7 @@ export default function Projects() {
         whileInView={{ y: 0, opacity: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
-        className="max-w-6xl mx-auto"
+        className="max-w-screen-2xl mx-auto"
       >
         <h2 className="text-2xl font-semibold mb-8">Selected Projects</h2>
 

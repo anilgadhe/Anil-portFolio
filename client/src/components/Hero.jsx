@@ -1,60 +1,22 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
 import pic from "../assets/passport.jpg"
 import resume from "../assets/Anil_resume.pdf"
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 
 
 export default function Hero() {
-  const fullName = "Anil Gadhe";
-  const [typed, setTyped] = useState("");
-  const [showCursor, setShowCursor] = useState(true);
-
-  useEffect(() => {
-    let typingTimeout;
-    let cursorInterval;
-    let resetTimeout;
-    if (typed.length < fullName.length) {
-      typingTimeout = setTimeout(() => {
-        setTyped(fullName.slice(0, typed.length + 1));
-      }, 250);
-    } else {
-      // After full name is typed, blink cursor for a while, then reset
-      cursorInterval = setInterval(() => setShowCursor(c => !c), 700);
-      resetTimeout = setTimeout(() => {
-        setTyped("");
-        setShowCursor(true);
-        clearInterval(cursorInterval);
-      }, 2000);
-    }
-    return () => {
-      clearTimeout(typingTimeout);
-      clearInterval(cursorInterval);
-      clearTimeout(resetTimeout);
-    };
-  }, [typed, fullName.length]);
-
   return (
-    <section id="home" className="pt-0 pb-20">
+    <section id="home" className="w-full py-8">
       <motion.div
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 2 }}
-        className="max-w-4xl mx-auto text-center"
+        className="mx-auto w-full max-w-6xl text-center"
       >
-        <h1 className="text-4xl md:text-6xl font-extrabold leading-tight min-h-[72px] flex items-center justify-center">
+        <h1 className="flex min-h-[72px] items-center justify-center text-4xl font-extrabold leading-tight md:text-6xl">
           <span className="mr-2">Hi, I’m</span>
-          <span className="relative inline-flex text-blue-400" style={{ minWidth: '3.5ch', fontFamily: 'monospace' }}>
-            {typed}
-            <motion.span
-              key={showCursor ? 'cursor-on' : 'cursor-off'}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              transition={{ duration: 2 }}
-              style={{ display: 'inline-block', width: '0.1ch' }}
-            >
-              |
-            </motion.span>
+          <span className="font-mono text-blue-400">
+            Anil Gadhe
           </span>
         </h1>
 

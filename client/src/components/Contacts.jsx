@@ -40,7 +40,7 @@ export default function Contact() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
-        className="max-w-3xl mx-auto"
+        className="max-w-5xl mx-auto"
       >
         <h2 className="text-2xl font-semibold mb-4">Get in touch</h2>
         <p className="dark:text-gray-400 text-gray-800 mb-6">

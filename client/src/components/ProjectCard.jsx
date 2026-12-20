@@ -19,7 +19,9 @@ export default function ProjectCard({ project }) {
           <div className="text-sm text-gray-600 dark:text-gray-300">MERN • Full Stack</div>
           <div className="flex items-center gap-3">
             <a href={project.demo} target="_blank" className="text-blue-400 text-sm hover:underline">Live</a>
-            <a href={project.code} className="text-blue-400 text-sm hover:underline">Code</a>
+            {project.code && (
+              <a href={project.code} className="text-blue-400 text-sm hover:underline">Code</a>
+            )}
           </div>
         </div>
       </div>

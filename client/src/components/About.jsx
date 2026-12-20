@@ -10,7 +10,7 @@ export default function About() {
         whileInView={{ y: 0, opacity: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.7 }}
-        className="max-w-5xl mx-auto"
+        className="max-w-screen-2xl mx-auto"
       >
         {/* Section Heading */}
         <div className="mb-8">
